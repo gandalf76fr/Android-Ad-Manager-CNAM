@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Appareil Photo Vintage",
+    "description": "Un bel objet de collection parfaitement fonctionnel. Vendu avec sa sacoche en cuir d'origine.",
+    "price": 120.0,
+    "location": "Lyon",
+    "imageUrl": "https://picsum.photos/id/250/600/400"
+  },
+  {
+    "title": "VTT Tout Terrain",
+    "description": "Cadre aluminium, 21 vitesses. Très peu servi, idéal pour les balades en forêt.",
+    "price": 350.0,
+    "location": "Grenoble",
+    "imageUrl": "https://picsum.photos/id/146/600/400"
+  },
+  {
+    "title": "Guitare Électrique",
+    "description": "Modèle pour débutant avec amplificateur 15W. Cordes neuves.",
+    "price": 200.0,
+    "location": "Nantes",
+    "imageUrl": "https://picsum.photos/id/145/600/400"
+  },
+  {
+    "title": "Collection de Vinyles",
+    "description": "Lot de 50 vinyles Rock des années 70-80 en excellent état.",
+    "price": 45.0,
+    "location": "Lille",
+    "imageUrl": "https://picsum.photos/id/111/600/400"
+  },
+  {
+    "title": "MacBook Pro 13",
+    "description": "Puce M1, 8Go RAM, 256Go SSD. État comme neuf, sous garantie.",
+    "price": 850.0,
+    "location": "Bordeaux",
+    "imageUrl": "https://picsum.photos/id/0/600/400"
+  }
+]
